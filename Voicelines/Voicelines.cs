@@ -247,7 +247,7 @@ public class Voicelines : BaseUnityPlugin
 	private static class HeroController_Die_Patch
 	{
 		[HarmonyPrefix]
-		private static void Prefix(HeroController __instance, ref bool nonLethal, ref bool frostDeath)
+		private static void Prefix(HeroController __instance, ref bool nonLethal, ref bool deathTypes)
 		{
 			PlayAudio("Death", DeathSound.Value, "^hero_damage");
 		}
